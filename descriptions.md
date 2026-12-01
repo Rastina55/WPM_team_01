@@ -171,28 +171,28 @@
 - 장소명: 특수 1팀 사무실
 - 세부 설명: 특수 1팀이 평상시 근무하는 사무실
 - 검색 키워드: 특수 1팀, 팀 사무실, 사무공간, 본부 내 사무실
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_team1_office.png
 
 ## loc_wpm_korea_hq.png
 - 분류: 장소
 - 장소명: WPM 한국지사 본부
 - 세부 설명: WPM 한국지사의 본부 건물
 - 검색 키워드: WPM 본부, 한국지사, 본부 건물, 본사, WPM 건물
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_wpm_korea_hq.png
 
 ## loc_training_center.png
 - 분류: 장소
 - 장소명: WPM 훈련실
 - 세부 설명: WPM 대원들이 훈련하는 공간
 - 검색 키워드: 훈련실, 훈련장, 트레이닝, 대원 훈련, 능력 훈련
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_training_center.png
 
 ## loc_department_store.png
 - 분류: 장소
 - 장소명: 백화점
 - 세부 설명: 특수 1팀의 임무 수행 장소인 백화점
 - 검색 키워드: 백화점, 쇼핑몰, 상업시설, 백화점 임무
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_department_store.png
 
 ## loc_highrise_building.png
 - 분류: 장소
