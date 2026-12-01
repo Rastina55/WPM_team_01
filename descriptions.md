@@ -227,28 +227,28 @@
 - 장소명: 자연재해 현장
 - 세부 설명: 특수 1팀이 출동하는 자연재해 발생 현장
 - 검색 키워드: 자연재해, 재난 현장, 재해 복구, 구조 활동, 재난 대응
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_disaster_site.png
 
 ## loc_outskirts_mansion.png
 - 분류: 장소
 - 장소명: 외곽 저택 및 용의자 은신처
 - 세부 설명: 특수 1팀의 임무 수행 장소인 외곽 저택 또는 용의자의 은신처
 - 검색 키워드: 외곽 저택, 저택, 용의자 은신처, 외딴집, 잠입 수사
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_outskirts_mansion.png
 
 ## loc_esper_rampage_site.png
 - 분류: 장소
 - 장소명: 초능력 폭주 현장
 - 세부 설명: 특수 1팀의 임무 수행 장소인 초능력 폭주 발생 현장
 - 검색 키워드: 초능력 폭주, 에스퍼 폭주, 능력 폭주, 폭주 현장, 긴급 출동
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_esper_rampage.png
 
 ## loc_collapsed_building.png
 - 분류: 장소
 - 장소명: 건물 붕괴 현장
 - 세부 설명: 특수 1팀의 임무 수행 장소인 건물 붕괴 현장
 - 검색 키워드: 건물 붕괴, 붕괴 현장, 무너진 건물, 잔해, 구조 작업
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_collapsed_building.png
 
 ## loc_wildfire_rescue.png
 - 분류: 장소
