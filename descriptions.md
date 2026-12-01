@@ -283,25 +283,25 @@
 - 장소명: 항만
 - 세부 설명: 특수 1팀의 임무 수행 장소인 항만
 - 검색 키워드: 항만, 항구, 부두, 선박, 항만 임무
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_harbor.png
 
 ## loc_downtown.png
 - 분류: 장소
 - 장소명: 도심 번화가
 - 세부 설명: 특수 1팀의 임무 수행 장소인 도심 번화가
 - 검색 키워드: 도심, 번화가, 시내, 도심 거리, 상가 거리
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_downtown.png
 
 ## loc_team1_dinner_restaurant.png
 - 분류: 장소
 - 장소명: 특수 1팀 회식 장소
 - 세부 설명: 특수 1팀이 회식하는 고깃집
 - 검색 키워드: 고깃집, 회식, 팀 회식, 저녁 식사, 특수 1팀 모임
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_team_dinner_restaurant.png
 
 ## loc_wpm_hq_infirmary.png
 - 분류: 장소
 - 장소명: WPM 본부 의무실
 - 세부 설명: WPM 본부 내부에 있는 의무실
 - 검색 키워드: 본부 의무실, 의무실, 치료실, 응급 처치, 부상 치료, WPM 본부
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_wpm_hq_infirmary.png
