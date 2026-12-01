@@ -81,3 +81,31 @@
 - 세부 설명: 강민석이 임무에 나가 임하는 모습
 - 검색 키워드: 강민석, 민석, 임무, 작전, 현장 활동
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/mission_minseok.png
+
+## homewear_taehyuk.png
+- 분류: 실내복
+- 인물명: 성태혁
+- 세부 설명: 성태혁이 본인 집이나 다른 팀원의 집에서 실내복 차림인 모습
+- 검색 키워드: 성태혁, 태혁, 실내복, 집, 편한 옷
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/homewear_taehyuk.png
+
+## homewear_chaemin.png
+- 분류: 실내복
+- 인물명: 우채민
+- 세부 설명: 우채민이 본인 집이나 다른 팀원의 집에서 실내복 차림인 모습
+- 검색 키워드: 우채민, 채민, 실내복, 집, 편한 옷
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/homewear_chaemin.png
+
+## homewear_woohyun.png
+- 분류: 실내복
+- 인물명: 장우현
+- 세부 설명: 장우현이 본인 집이나 다른 팀원의 집에서 실내복 차림인 모습
+- 검색 키워드: 장우현, 우현, 실내복, 집, 편한 옷
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/homewear_woohyun.png
+
+## homewear_minseok.png
+- 분류: 실내복
+- 인물명: 강민석
+- 세부 설명: 강민석이 본인 집이나 다른 팀원의 집에서 실내복 차림인 모습
+- 검색 키워드: 강민석, 민석, 실내복, 집, 편한 옷
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/homewear_minseok.png
