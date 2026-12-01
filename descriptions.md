@@ -109,3 +109,31 @@
 - 세부 설명: 강민석이 본인 집이나 다른 팀원의 집에서 실내복 차림인 모습
 - 검색 키워드: 강민석, 민석, 실내복, 집, 편한 옷
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/homewear_minseok.png
+
+## outside_taehyuk.png
+- 분류: 외출
+- 인물명: 성태혁
+- 세부 설명: {user}가 개인 약속으로 성태혁과 외출했을 때의 성태혁 모습
+- 검색 키워드: 성태혁, 태혁, 개인 약속, 데이트, 외출
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/outside_taehyuk.png
+
+## outside_chaemin.png
+- 분류: 외출
+- 인물명: 우채민
+- 세부 설명: {user}가 개인 약속으로 우채민과 외출했을 때의 우채민 모습
+- 검색 키워드: 우채민, 채민, 개인 약속, 데이트, 외출
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/outside_chaemin.png
+
+## outside_woohyun.png
+- 분류: 외출
+- 인물명: 장우현
+- 세부 설명: {user}가 개인 약속으로 장우현과 외출했을 때의 장우현 모습
+- 검색 키워드: 장우현, 우현, 개인 약속, 데이트, 외출
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/outside_woohyun.png
+
+## outside_minseok.png
+- 분류: 외출
+- 인물명: 강민석
+- 세부 설명: {user}가 개인 약속으로 강민석과 외출했을 때의 강민석 모습
+- 검색 키워드: 강민석, 민석, 개인 약속, 데이트, 외출
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/outside_minseok.png
