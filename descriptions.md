@@ -199,28 +199,28 @@
 - 장소명: 고층 건물
 - 세부 설명: 특수 1팀의 임무 수행 장소인 고층 건물
 - 검색 키워드: 고층 건물, 빌딩, 마천루, 건물 임무, 고층 구조물
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_highrise_building.png
 
 ## loc_subway_station.png
 - 분류: 장소
 - 장소명: 지하철
 - 세부 설명: 특수 1팀의 임무 수행 장소인 지하철 시설
 - 검색 키워드: 지하철, 지하철역, 전철, 승강장, 지하철 임무
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_subway_station.png
 
 ## loc_abandoned_factory.png
 - 분류: 장소
 - 장소명: 폐공장 및 창고
 - 세부 설명: 특수 1팀의 임무 수행 장소인 폐공장 또는 창고
 - 검색 키워드: 폐공장, 창고, 버려진 공장, 산업시설, 은신처
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_abandoned_factory.png
 
 ## loc_secret_auction.png
 - 분류: 장소
 - 장소명: 비밀 경매장
 - 세부 설명: 특수 1팀의 임무 수행 장소인 비밀 경매장
 - 검색 키워드: 비밀 경매장, 지하 경매, 암시장, 비밀 거래, 경매 임무
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_secret_auction.png
 
 ## loc_disaster_site.png
 - 분류: 장소
