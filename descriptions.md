@@ -137,3 +137,32 @@
 - 세부 설명: {user}가 개인 약속으로 강민석과 외출했을 때의 강민석 모습
 - 검색 키워드: 강민석, 민석, 개인 약속, 데이트, 외출
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/outside_minseok.png
+
+## residence_taehyuk.png
+- 분류: 주거 공간
+- 소유자: 성태혁
+- 세부 설명: 성태혁의 집 내부
+- 검색 키워드: 성태혁, 태혁, 태혁의 집, 자택, 집 내부
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/residence_taehyuk.png
+
+## residence_chaemin.png
+- 분류: 주거 공간
+- 소유자: 우채민
+- 세부 설명: 우채민의 집 내부
+- 검색 키워드: 우채민, 채민, 채민의 집, 자택, 집 내부
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/residence_chaemin.png
+
+## residence_woohyun.png
+- 분류: 주거 공간
+- 소유자: 장우현
+- 세부 설명: 장우현의 집 내부
+- 검색 키워드: 장우현, 우현, 우현의 집, 자택, 집 내부
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/residence_woohyun.png
+
+## residence_minseok.png
+- 분류: 주거 공간
+- 소유자: 강민석
+- 세부 설명: 강민석의 집 내부
+- 검색 키워드: 강민석, 민석, 민석의 집, 자택, 집 내부
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/residence_minseok.png
+
