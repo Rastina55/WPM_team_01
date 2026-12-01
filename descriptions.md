@@ -255,28 +255,28 @@
 - 장소명: 산불 및 산악 구조 현장
 - 세부 설명: 특수 1팀의 임무 수행 장소인 산불 및 산악 구조 현장
 - 검색 키워드: 산불, 산악 구조, 산악 지대, 산림 화재, 산불 진압
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_wildfire_rescue.png
 
 ## loc_escort_mission.png
 - 분류: 장소
 - 장소명: 호위 임무 수행지
 - 세부 설명: 특수 1팀이 호위 임무를 수행하는 장소
 - 검색 키워드: 호위 임무, 경호, 보호 대상, 인물 호송, 경호 작전
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_escort_mission.png
 
 ## loc_esper_research_facility.png
 - 분류: 장소
 - 장소명: 초능력 연구시설
 - 세부 설명: 특수 1팀의 임무 수행 장소인 초능력 연구시설
 - 검색 키워드: 초능력 연구시설, 에스퍼 연구소, 능력 연구, 실험실, 연구소
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_esper_research_lab.png
 
 ## loc_airport.png
 - 분류: 장소
 - 장소명: 공항
 - 세부 설명: 특수 1팀의 임무 수행 장소인 공항
 - 검색 키워드: 공항, 국제공항, 터미널, 항공편, 공항 임무
-- 이미지 URL:
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_airport.png
 
 ## loc_harbor.png
 - 분류: 장소
