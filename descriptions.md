@@ -236,7 +236,7 @@
 - 검색 키워드: 외곽 저택, 저택, 용의자 은신처, 외딴집, 잠입 수사
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_outskirts_mansion.png
 
-## loc_esper_rampage_site.png
+## loc_esper_rampage.png
 - 분류: 장소
 - 장소명: 초능력 폭주 현장
 - 세부 설명: 특수 1팀의 임무 수행 장소인 초능력 폭주 발생 현장
@@ -264,7 +264,7 @@
 - 검색 키워드: 호위 임무, 경호, 보호 대상, 인물 호송, 경호 작전
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_escort_mission.png
 
-## loc_esper_research_facility.png
+## loc_esper_research_lab.png
 - 분류: 장소
 - 장소명: 초능력 연구시설
 - 세부 설명: 특수 1팀의 임무 수행 장소인 초능력 연구시설
@@ -292,7 +292,7 @@
 - 검색 키워드: 도심, 번화가, 시내, 도심 거리, 상가 거리
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM_team_01/refs/heads/main/loc_downtown.png
 
-## loc_team1_dinner_restaurant.png
+## loc_team_dinner_restaurant.png
 - 분류: 장소
 - 장소명: 특수 1팀 회식 장소
 - 세부 설명: 특수 1팀이 회식하는 고깃집
